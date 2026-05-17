@@ -271,6 +271,6 @@ If you found this project helpful or inspiring, please consider giving it a **�
 
 **Built with passion. Designed with purpose. Crafted for impact.**
 
-*© 2025 STRĪD Redesign Project — [Your Name]*
+*© 2025 STRĪD Redesign Project — Farhan Ul Hassan
 
 </div>
